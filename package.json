@@ -1,0 +1,25 @@
+{
+  "name": "mcp-simple-docs",
+  "version": "1.0.0",
+  "description": "A simple MCP server that serves documentation from llms.txt files",
+  "type": "module",
+  "bin": {
+    "mcp-simple-docs": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["mcp", "llms-txt", "documentation"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}
